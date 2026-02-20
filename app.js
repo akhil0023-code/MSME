@@ -1,4 +1,3 @@
-/* ---------------- Login Page ---------------- */
 const loginForm = document.getElementById("loginForm");
 
 if(loginForm){
@@ -18,7 +17,6 @@ if(loginForm){
 }
 
 
-/* ---------------- Loan Application Page ---------------- */
 const loanForm = document.getElementById("loanForm");
 if(loanForm){
     loanForm.addEventListener("submit", e=>{
@@ -46,7 +44,6 @@ if(loanForm){
     });
 }
 
-/* ---------------- Loan Offers Page ---------------- */
 const offersDiv = document.getElementById("offers");
 if(offersDiv){
     const score = parseInt(localStorage.getItem("eligibilityScore"));
@@ -98,7 +95,6 @@ function goStatus(){
     window.location.href="status.html";
 }
 
-/* ---------------- Application Status Page ---------------- */
 const lenderNameSpan=document.getElementById("lenderName");
 const statusTextSpan=document.getElementById("statusText");
 
@@ -110,3 +106,4 @@ if(lenderNameSpan && statusTextSpan){
 function goHome(){
     window.location.href="index.html";
 }
+
